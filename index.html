@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#552b3d">
+<title>14-Day Reset | Fitness & Skin</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23552b3d'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='28' fill='%23f5dfb7'%3E14%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="brandmark">14</div><div><div class="eyebrow">YOUR DAILY RESET</div><h1>Fitness <span>&</span> Skin</h1></div></div>
+  <button id="installBtn" class="ghost" hidden>Install app</button>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">14 DAYS · ONE DAY AT A TIME</p>
+      <h2>Small habits.<br><em>Steady progress.</em></h2>
+      <p>Track your movement, meals, hydration, skincare and sleep — without chasing perfection.</p>
+      <div class="hero-actions"><button id="todayBtn" class="primary">Go to today</button><span id="dateLabel"></span></div>
+    </div>
+    <div class="ring-wrap"><div class="ring" id="todayRing"><div><strong id="todayPct">0%</strong><small>today done</small></div></div></div>
+  </section>
+
+  <section class="stats">
+    <article><span class="stat-icon">✓</span><div><strong id="totalDone">0</strong><small>tasks completed</small></div></article>
+    <article><span class="stat-icon">▦</span><div><strong id="daysDone">0/14</strong><small>days completed</small></div></article>
+    <article><span class="stat-icon">✦</span><div><strong id="streak">0</strong><small>day streak</small></div></article>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">YOUR JOURNEY</p><h2>14-day calendar</h2></div><span class="muted">Tap a day to track it</span></section>
+  <section class="day-grid" id="dayGrid" aria-label="Choose a day"></section>
+
+  <section class="tracker" id="tracker">
+    <div class="tracker-head">
+      <div><p class="eyebrow" id="dayEyebrow">DAY 1 OF 14</p><h2 id="dayTitle">Start strong</h2><p class="muted" id="daySubtitle">A balanced first day</p></div>
+      <div class="day-progress"><strong id="dayCount">0/0</strong><small>completed</small></div>
+    </div>
+    <div class="progress-track"><div id="dayBar"></div></div>
+    <div id="taskGroups"></div>
+    <section class="notes">
+      <label for="notesInput">Daily notes / how you felt</label>
+      <textarea id="notesInput" placeholder="Energy, mood, skin changes, or anything you noticed…"></textarea>
+      <div class="note-foot"><span>Saved automatically on this device</span><button id="clearDay" class="text-btn">Reset this day</button></div>
+    </section>
+  </section>
+
+  <section class="section-head"><div><p class="eyebrow">ZOOM OUT</p><h2>Your progress</h2></div></section>
+  <section class="overview">
+    <div class="overview-head"><span>Daily completion</span><strong id="overallPct">0%</strong></div>
+    <div class="progress-track"><div id="overallBar"></div></div>
+    <div class="mini-bars" id="miniBars"></div>
+    <p class="muted small">Your progress is stored locally in this browser. It is not sent to a server.</p>
+  </section>
+  <footer><strong>Remember:</strong> Consistency beats perfection. You cannot target fat loss from only the face or belly. Rest when needed, and stop if you feel pain, dizziness or unwell.</footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

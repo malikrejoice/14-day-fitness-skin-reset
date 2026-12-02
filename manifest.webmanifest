@@ -1,0 +1,10 @@
+{
+  "name": "14-Day Fitness & Skin Reset",
+  "short_name": "14-Day Reset",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f4ef",
+  "theme_color": "#552b3d",
+  "description": "A simple 14-day workout, food, water, skincare and sleep checklist.",
+  "icons": [{"src":"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23552b3d'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='28' fill='%23f5dfb7'%3E14%3C/text%3E%3C/svg%3E","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
